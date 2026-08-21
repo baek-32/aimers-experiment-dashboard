@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIMERS Experiment Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+
+        <h1>AIMERS 실험 기록 대시보드</h1>
+
+        <p>
+            LG Aimers 해커톤을 진행하며 모델 실험 결과를 정리하고 비교하는 과정을
+            화면으로 표현해보기 위한 프론트엔드 학습 프로젝트입니다.
+        </p>
+
+        <section>
+            <h2>요약</h2>
+            <p>총 실험 수: <span id="total-count">3</span>개</p>
+        </section>
+
+        <section>
+            <h2>필터</h2>
+            <button id="show-all">전체 보기</button>
+            <button id="show-good">우수 실험 보기</button>
+        </section>
+
+        <section>
+            <h2>실험 목록</h2>
+
+            <div id="experiment-list">
+                <article>
+                    <h3>Experiment 1</h3>
+                    <p>모델: 기준 모델</p>
+                    <p>특징: 기본 피처 세트</p>
+                    <p>점수: 0.1842</p>
+                    <p>메모: 첫 번째 기준 성능을 확인하기 위한 샘플 실험입니다.</p>
+                </article>
+
+                <article>
+                    <h3>Experiment 2</h3>
+                    <p>모델: 피처 추가 모델</p>
+                    <p>특징: 선수/팀 관련 피처 추가</p>
+                    <p>점수: 0.1817</p>
+                    <p>메모: 피처를 추가했을 때 성능 변화를 확인하기 위한 샘플 실험입니다.</p>
+                </article>
+
+                <article>
+                    <h3>Experiment 3</h3>
+                    <p>모델: 앙상블 모델</p>
+                    <p>특징: 여러 모델 예측값 조합</p>
+                    <p>점수: 0.1808</p>
+                    <p>메모: 여러 모델 결과를 조합한 샘플 실험입니다.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
